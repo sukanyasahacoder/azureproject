@@ -1,0 +1,15 @@
+{
+	"name": "df-azureprojsukanya",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a7f1777e-53d0-47cd-b9b0-ad82cad1d9f8",
+		"tenantId": "1c0a97b0-3f6d-4ef8-94fc-5d896886ed14"
+	}
+}
